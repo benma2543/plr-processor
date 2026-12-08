@@ -1,0 +1,6 @@
+fastapi[standard]
+python-multipart
+aiofiles
+pymupdf
+ebooklib
+beautifulsoup4
